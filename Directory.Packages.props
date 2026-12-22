@@ -1,11 +1,4 @@
 <Project>
-  <PropertyGroup>
-    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
-  </PropertyGroup>
-  <ItemGroup>
-    <GlobalPackageReference Include="Microsoft.CodeAnalysis.CSharp.CodeStyle" Version="5.9.0" />
-  </ItemGroup>
   <ItemGroup>
     <PackageVersion Include="Aetos.CSharpPolyfills" Version="0.2.1" />
     <PackageVersion Include="JetBrains.Annotations" Version="2026.2.0" />
