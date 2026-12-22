@@ -5,6 +5,7 @@
     "allowPrerelease": false
   },
   "msbuild-sdks": {
+    "Aetos.Build.Sdk": "0.1.1",
     "MSTest.Sdk": "4.4.0"
   },
   "test": {
