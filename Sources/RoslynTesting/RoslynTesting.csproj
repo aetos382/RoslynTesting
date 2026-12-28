@@ -5,7 +5,6 @@
     <AssemblyName>Aetos.RoslynTesting</AssemblyName>
     <RootNamespace>$(AssemblyName)</RootNamespace>
     <IsPackable>true</IsPackable>
-    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
   </PropertyGroup>
 
   <ItemGroup>
