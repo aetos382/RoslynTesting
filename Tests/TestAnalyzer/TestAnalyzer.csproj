@@ -16,7 +16,7 @@
       <PrivateAssets>all</PrivateAssets>
       <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
-    <PackageReference Include="Microsoft.CodeAnalysis.ResxSourceGenerator">
+    <PackageReference Include="Aetos.ResxSourceGenerator">
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
   </ItemGroup>
